@@ -12,6 +12,6 @@ export class BotonEnlace {
   icono = input<string>('');
 
   /* CONTADOR DE CLICS */
-  clics = 0
+  clics = 0;
   contarClic() { this.clics++; }
 }
