@@ -8,4 +8,9 @@ import { Destacado } from '../destacado/destacado';
   styleUrl: './perfil.css',
   templateUrl: './perfil.html',
 })
-export class Perfil {}
+export class Perfil {
+  temaOscuro = true;
+  cambiarTema() {
+    this.temaOscuro = !this.temaOscuro;
+  }
+}

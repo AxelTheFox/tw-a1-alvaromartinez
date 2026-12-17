@@ -1,5 +1,11 @@
-<main class="min-h-screen bg-gray-950 text-white flex justify-center px-5 py-12">
+<main [class.dark]="temaOscuro" [class.bg-gray-950]="temaOscuro" [class.text-white]="temaOscuro" [class.bg-gray-100]="!temaOscuro" [class.text-gray-900]="!temaOscuro"
+class="min-h-screen flex justify-center px-5 py-12 transition-colors duration-300">
     <section class="w-full max-w-md text-center">
+        <div class="flex justify-end mb-6">
+            <button (click)="cambiarTema()" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-full transition"type="button">
+                {{ temaOscuro ? '☀️ Modo claro' : '🌙 Modo oscuro' }}
+            </button>
+        </div>
         <img src="/images/pfp.jpeg" alt="Foto de perfil" class="w-28 h-28 rounded-full mx-auto mb-5 object-cover border-4 border-purple-500">
         <h1 class="text-3xl font-bold">Álvaro Martínez</h1>
         <p class="text-purple-400 mt-2">@axelthefox_</p>
