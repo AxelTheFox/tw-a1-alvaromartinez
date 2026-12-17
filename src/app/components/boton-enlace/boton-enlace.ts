@@ -10,4 +10,8 @@ export class BotonEnlace {
   titulo = input.required<string>();
   url = input.required<string>();
   icono = input<string>('');
+
+  /* CONTADOR DE CLICS */
+  clics = 0
+  contarClic() { this.clics++; }
 }

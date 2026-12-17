@@ -1,6 +1,7 @@
-<a [href]="url()" target="_blank" rel="noopener noreferrer"
+<a [href]="url()" (click)="contarClic()" target="_blank" rel="noopener noreferrer"
 class="flex items-center justify-between w-full bg-white dark:bg-gray-800 text-gray-900 dark:text-white px-5
 py-4 rounded-xl shadow hover:bg-purple-50 dark:hover:bg-gray-700 hover:scale-105 transition">
     <span class="flex items-center gap-3 font-semibold"><i [class]="icono()"></i>{{ titulo() }}</span>
     <span>↗</span>
 </a>
+<span class="text-xs text-gray-500">{{ clics }} clics</span>
