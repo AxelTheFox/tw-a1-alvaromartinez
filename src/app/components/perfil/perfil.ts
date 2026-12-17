@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 import { ListaEnlaces } from '../lista-enlaces/lista-enlaces';
+import { Destacado } from '../destacado/destacado';
 
 @Component({
-  imports: [ListaEnlaces],
+  imports: [ListaEnlaces, Destacado],
   selector: 'app-perfil',
   styleUrl: './perfil.css',
   templateUrl: './perfil.html',
