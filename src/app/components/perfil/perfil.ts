@@ -1,8 +1,8 @@
 import { Component } from '@angular/core';
-import { BotonEnlace } from '../boton-enlace/boton-enlace';
+import { ListaEnlaces } from '../lista-enlaces/lista-enlaces';
 
 @Component({
-  imports: [BotonEnlace],
+  imports: [ListaEnlaces],
   selector: 'app-perfil',
   styleUrl: './perfil.css',
   templateUrl: './perfil.html',
