@@ -9,8 +9,9 @@ import { Destacado } from '../destacado/destacado';
   templateUrl: './perfil.html',
 })
 export class Perfil {
-  temaOscuro = true;
+  temaOscuro = localStorage.getItem('temaOscuro') !== 'false';
   cambiarTema() {
     this.temaOscuro = !this.temaOscuro;
+    localStorage.setItem('temaOscuro', String(this.temaOscuro));
   }
 }
